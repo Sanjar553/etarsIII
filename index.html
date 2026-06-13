@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Brawl Arena - Skinlar va Super Rejimlar (FPS Optimized)</title>
+    <title>Brawl Starsni bilasizmi? EstoniC kompaniyasi sizga yangi Brawl Starsga o'xshagan Brawl Etars taqdim etdi!</title>
     <!-- Tailwind CSS modern UI uchun -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -46,12 +46,12 @@
                 <div class="flex flex-wrap items-center justify-center gap-2">
                     <!-- Grafikani optimallashtirish tugmasi -->
                     <button onclick="toggleFpsBooster()" id="lobby-fps-btn" class="bg-emerald-600 text-slate-950 font-black px-3 py-1.5 rounded-xl text-xs flex items-center gap-1 transition-all hover:scale-105">
-                        <span>⚡</span> FPS Booster: YOQILGAN
+                         FPS Booster: Yoqilgan
                     </button>
 
                     <!-- Qurilma / Rejim Tanlash Tugmasi -->
                     <div class="flex items-center gap-1 bg-slate-950 p-1.5 rounded-2xl border border-slate-800">
-                        <span class="text-[10px] font-bold text-slate-400 px-1">BOSHQARUV:</span>
+                        <span class="text-[10px] font-bold text-slate-400 px-1">Boshqaruv:</span>
                         <button onclick="toggleControlMode('pc')" id="mode-pc-btn" class="px-2.5 py-1 rounded-xl text-xs font-black transition-all bg-amber-500 text-slate-950">💻 PC</button>
                         <button onclick="toggleControlMode('mobile')" id="mode-mobile-btn" class="px-2.5 py-1 rounded-xl text-xs font-black transition-all bg-slate-800 text-slate-400">📱 Telefon</button>
                     </div>
@@ -67,15 +67,15 @@
                         <div class="grid grid-cols-3 gap-3">
                             <button onclick="selectBrawler('colt')" id="b-colt" class="brawler-card-btn p-3 rounded-2xl bg-slate-800 border-2 border-slate-700 flex flex-col items-center hover:scale-[1.03] transition-all">
                                 <div class="w-12 h-12 bg-gradient-to-tr from-blue-600 to-sky-400 rounded-full flex items-center justify-center text-3xl mb-1 shadow-md">🤠</div>
-                                <span class="font-extrabold text-sm">Kolt</span>
+                                <span class="font-extrabold text-sm">SuperKol</span>
                             </button>
                             <button onclick="selectBrawler('shelly')" id="b-shelly" class="brawler-card-btn p-3 rounded-2xl bg-slate-800 border-2 border-slate-700 flex flex-col items-center hover:scale-[1.03] transition-all">
                                 <div class="w-12 h-12 bg-gradient-to-tr from-purple-600 to-fuchsia-400 rounded-full flex items-center justify-center text-3xl mb-1 shadow-md">👩‍🎤</div>
-                                <span class="font-extrabold text-sm">Shelli</span>
+                                <span class="font-extrabold text-sm">Shel-lisa</span>
                             </button>
                             <button onclick="selectBrawler('primo')" id="b-primo" class="brawler-card-btn p-3 rounded-2xl bg-slate-800 border-2 border-slate-700 flex flex-col items-center hover:scale-[1.03] transition-all">
                                 <div class="w-12 h-12 bg-gradient-to-tr from-red-600 to-orange-500 rounded-full flex items-center justify-center text-3xl mb-1 shadow-md">🤼‍♂️</div>
-                                <span class="font-extrabold text-sm">Primo</span>
+                                <span class="font-extrabold text-sm">Primary</span>
                             </button>
                         </div>
                     </div>
@@ -99,22 +99,22 @@
                         <p id="info-skin-desc" class="text-xs text-slate-300 leading-relaxed mb-4">Lazer qurollari bilan jihozlangan robotlashtirilgan o'qchi.</p>
                         
                         <div class="bg-slate-900 p-3 rounded-xl border border-slate-800/80 mb-4">
-                            <p class="text-xs font-black text-red-400 mb-1">🔥 ULTRA KUCHI (SUPER):</p>
+                            <p class="text-xs font-black text-red-400 mb-1">Ultra Kuchi:</p>
                             <p id="info-skin-super" class="text-xs text-slate-300 font-medium">Plazma Lazer nuri bilan barcha to'siqlarni teshib o'tadi.</p>
                         </div>
 
                         <!-- Stats -->
                         <div class="space-y-2 text-[10px] font-bold text-slate-400">
                             <div>
-                                <div class="flex justify-between mb-0.5"><span>HUJUM (ATTACK)</span><span id="st-attack-val">80%</span></div>
+                                <div class="flex justify-between mb-0.5"><span>Hujum:</span><span id="st-attack-val">80%</span></div>
                                 <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden"><div id="st-attack-bar" class="bg-red-500 h-full transition-all duration-300" style="width: 80%"></div></div>
                             </div>
                             <div>
-                                <div class="flex justify-between mb-0.5"><span>SALOMATLIK (HEALTH)</span><span id="st-health-val">45%</span></div>
+                                <div class="flex justify-between mb-0.5"><span>Salomatlik:</span><span id="st-health-val">45%</span></div>
                                 <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden"><div id="st-health-bar" class="bg-green-500 h-full transition-all duration-300" style="width: 45%"></div></div>
                             </div>
                             <div>
-                                <div class="flex justify-between mb-0.5"><span>TEZLIK (SPEED)</span><span id="st-speed-val">90%</span></div>
+                                <div class="flex justify-between mb-0.5"><span>Tezlik:</span><span id="st-speed-val">90%</span></div>
                                 <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden"><div id="st-speed-bar" class="bg-blue-500 h-full transition-all duration-300" style="width: 90%"></div></div>
                             </div>
                         </div>
@@ -122,14 +122,14 @@
 
                     <!-- Kirish Tugmasi -->
                     <button id="start-btn" onclick="startGame()" class="w-full mt-6 bg-gradient-to-r from-yellow-500 via-amber-500 to-orange-500 text-slate-950 font-black py-4 px-6 rounded-2xl text-xl uppercase tracking-wider hover:brightness-110 active:scale-95 transition-all shadow-lg border-b-4 border-orange-700">
-                        Jangga Kirish! ⚔️
+                        Brawl!
                     </button>
                 </div>
             </div>
 
             <!-- Boshqaruv haqida yo'riqnoma -->
             <div class="mt-6 text-center text-xs text-slate-500 border-t border-slate-800 pt-4" id="control-guideline">
-                💻 **Kompyuterda:** Harakatlanish uchun `W, A, S, D` va sichqoncha bilan nishonga olib otish. Ultra kuch uchun **Bo'shliq (Spacebar)** yoki **E** tugmasi.
+                **Kompyuterda:** Harakatlanish uchun `W, A, S, D` va sichqoncha bilan nishonga olib otish. Ultra kuch uchun **Bo'shliq** yoki **E** tugmasi.
             </div>
         </div>
     </div>
@@ -137,7 +137,7 @@
     <!-- O'YIN TUGASHI EKRANI -->
     <div id="game-over-screen" class="hidden absolute inset-0 bg-slate-950/96 z-50 flex flex-col items-center justify-center p-4 text-white">
         <div class="max-w-md w-full bg-slate-900 border-4 border-red-500 rounded-3xl p-8 text-center shadow-2xl" id="game-over-box">
-            <h2 id="game-result-title" class="text-5xl font-black text-red-500 uppercase tracking-widest mb-4">Mag'lubiyat!</h2>
+            <h2 id="game-result-title" class="text-5xl font-black text-red-500 uppercase tracking-widest mb-4">Yutish hammaga ham emas. Afsuski siz yutqazdigiz.</h2>
             <p id="game-result-desc" class="text-lg text-slate-300 mb-6">Siz 5-o'rinni egalladingiz.</p>
             
             <div class="bg-slate-955 p-4 rounded-2xl mb-6 border border-slate-800 flex justify-around shadow-inner">
@@ -153,7 +153,7 @@
             </div>
 
             <button onclick="resetToMenu()" class="w-full bg-gradient-to-r from-blue-500 to-indigo-600 text-white font-black py-4 px-6 rounded-2xl text-lg uppercase tracking-wider hover:from-blue-400 hover:to-indigo-500 transition-all active:scale-95 shadow-lg">
-                Asosiy Menyu 🏠
+                Asosiy Menyu | Home
             </button>
         </div>
     </div>
@@ -164,9 +164,9 @@
             <div class="flex items-center gap-3">
                 <span id="hud-avatar" class="text-3xl bg-slate-800 p-1.5 rounded-xl border border-slate-700">🤠</span>
                 <div>
-                    <h3 id="hud-name" class="font-extrabold text-sm leading-none text-yellow-300">Siz (Kolt)</h3>
+                    <h3 id="hud-name" class="font-extrabold text-sm leading-none text-yellow-300">Siz</h3>
                     <div class="flex items-center gap-1.5 mt-1.5 text-xs text-green-400 font-bold">
-                        <span>💪 <span id="hud-power-cubes" class="text-white font-black bg-green-600/30 px-1.5 py-0.5 rounded">0</span> Kuch</span>
+                         <span id="hud-power-cubes" class="text-white font-black bg-green-600/30 px-1.5 py-0.5 rounded">0</span>Kuch Va Salomatlik</span>
                     </div>
                 </div>
             </div>
@@ -181,18 +181,18 @@
                 <div class="w-[48px] bg-slate-950 h-2.5 rounded overflow-hidden border border-slate-800"><div id="hud-ammo-2" class="bg-gradient-to-r from-orange-500 to-amber-400 h-full w-full"></div></div>
                 <div class="w-[48px] bg-slate-950 h-2.5 rounded overflow-hidden border border-slate-800"><div id="hud-ammo-3" class="bg-gradient-to-r from-orange-500 to-amber-400 h-full w-full"></div></div>
             </div>
-            <div id="regen-status" class="text-[9px] text-emerald-400 font-bold mt-1 animate-pulse hidden">❇️ Sog'ayish faol</div>
+            <div id="regen-status" class="text-[9px] text-emerald-400 font-bold mt-1 animate-pulse hidden">Sog'ayish Boshlandi. Urishga chiqmang!</div>
         </div>
 
         <div class="flex flex-col gap-1 items-end">
             <!-- Jonli FPS hisoblagich va Optimallik Tizimi -->
             <div class="bg-slate-900/90 p-2 px-3 rounded-2xl border border-slate-700/80 backdrop-blur-md flex flex-col items-end gap-1 shadow-xl pointer-events-auto mb-2">
                 <div class="flex items-center gap-2">
-                    <span class="text-[10px] font-bold text-slate-400">FPS:</span>
+                    <span class="text-[10px] font-bold text-slate-400">FPS (Frame Per Second):</span>
                     <span id="fps-counter" class="font-black text-emerald-400 text-sm">60</span>
                 </div>
                 <button onclick="toggleFpsBooster()" id="hud-fps-btn" class="text-[9px] bg-emerald-600/20 text-emerald-400 font-bold px-2 py-0.5 rounded-lg border border-emerald-500/30 active:scale-95 transition-all">
-                    FPS Booster: YOQILGAN
+                    FPS Booster: Yoqilgan
                 </button>
             </div>
 
@@ -203,7 +203,7 @@
                 </div>
                 <div class="h-8 w-px bg-slate-700"></div>
                 <div class="text-right">
-                    <p class="text-[10px] text-slate-400 uppercase font-black">Zaharli Zona</p>
+                    <p class="text-[10px] text-slate-400 uppercase font-black">Gaz</p>
                     <p id="hud-zone-timer" class="text-2xl font-black text-yellow-400 animate-pulse">Tarqalmoqda</p>
                 </div>
             </div>
@@ -344,7 +344,7 @@
                 skins: [
                     {
                         id: "colt_classic",
-                        name: "Klassik Kolt",
+                        name: "Klassic SuperKolt",
                         emoji: "🤠",
                         color: "#3b82f6",
                         bulletColor: "#60a5fa",
@@ -354,28 +354,28 @@
                     },
                     {
                         id: "colt_cyber",
-                        name: "Kiber-Kolt",
+                        name: "Kiber-SuperKolt",
                         emoji: "🤖",
                         color: "#06b6d4",
                         bulletColor: "#22d3ee",
                         desc: "Lazerlar bilan jihozlangan futuristik robot.",
-                        superName: "Plazma Lazer ⚡",
+                        superName: "Plazma Lazer",
                         superDesc: "To'siqlar va dushmanlarni teshib o'tadigan, ulkan plazma nurini chiqaradi."
                     },
                     {
                         id: "colt_fire",
-                        name: "Olovli Kolt",
+                        name: "Flame-Kolt",
                         emoji: "🔥",
                         color: "#f97316",
                         bulletColor: "#ef4444",
                         desc: "Magmatik olov to'plari bilan qurollangan olov brawler.",
-                        superName: "Magma Girdobi ☄️",
+                        superName: "Magma Girdobi ",
                         superDesc: "Katta hududni qamrab oluvchi, portlovchi va yoquvchi olov to'plarini otadi."
                     }
                 ]
             },
             shelly: {
-                name: "Shelli",
+                name: "SuperShell",
                 baseEmoji: "👩‍🎤",
                 maxHp: 4600,
                 speed: 3.8,
@@ -389,7 +389,7 @@
                 skins: [
                     {
                         id: "shelly_classic",
-                        name: "Klassik Shelli",
+                        name: "Klassik Super-Shell",
                         emoji: "👩‍🎤",
                         color: "#a855f7",
                         bulletColor: "#c084fc",
@@ -399,7 +399,7 @@
                     },
                     {
                         id: "shelly_star",
-                        name: "Yulduzli Shelli",
+                        name: "StarShell",
                         emoji: "⭐",
                         color: "#fbbf24",
                         bulletColor: "#fde047",
@@ -409,7 +409,7 @@
                     },
                     {
                         id: "shelly_toxic",
-                        name: "Zaharli Shelli",
+                        name: "Potion-SuperShell",
                         emoji: "☣️",
                         color: "#22c55e",
                         bulletColor: "#86efac",
@@ -420,7 +420,7 @@
                 ]
             },
             primo: {
-                name: "Primo",
+                name: "PRomi",
                 baseEmoji: "🤼‍♂️",
                 maxHp: 6800,
                 speed: 4.4,
@@ -434,7 +434,7 @@
                 skins: [
                     {
                         id: "primo_classic",
-                        name: "Klassik Primo",
+                        name: "Klassik PRomi",
                         emoji: "🤼‍♂️",
                         color: "#ef4444",
                         bulletColor: "#fca5a5",
@@ -444,7 +444,7 @@
                     },
                     {
                         id: "primo_gold",
-                        name: "Oltin Primo",
+                        name: "Oltin PRomi",
                         emoji: "👑",
                         color: "#fbbf24",
                         bulletColor: "#fef08a",
@@ -454,7 +454,7 @@
                     },
                     {
                         id: "primo_ice",
-                        name: "Muzli Primo",
+                        name: "Muzli PRomi",
                         emoji: "🥶",
                         color: "#06b6d4",
                         bulletColor: "#99f6e4",
@@ -466,7 +466,7 @@
             }
         };
 
-        const BOT_NAMES = ['Sherali', 'Bobur', 'Temur', 'Iskandar', 'Sardor', 'Doston', 'Alisher', 'Jahongir', 'Rustam'];
+        const BOT_NAMES = ['Sherali', '[Ismi bu versiyada yo'q]', '[Ismi bu versiyada yo'q]', '[Ismi bu versiyada yo'q]', '[Ismi bu versiyada yo'q]', 'Doston', 'jsrbk', 'Sanjar_brawler', 'Kressida Kovell'];
 
         // --- GLOBAL VARIABLES ---
         const canvas = document.getElementById('gameCanvas');
